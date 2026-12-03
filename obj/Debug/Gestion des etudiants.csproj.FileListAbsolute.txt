@@ -1,0 +1,43 @@
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\obj\Debug\Gestion des etudiants.csproj.AssemblyReference.cache
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\obj\Debug\Gestion_des_etudiants.Form1.resources
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\obj\Debug\Gestion_des_etudiants.Properties.Resources.resources
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\obj\Debug\Gestion des etudiants.csproj.GenerateResource.cache
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\obj\Debug\Gestion des etudiants.csproj.CoreCompileInputs.cache
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Gestion des etudiants.exe.config
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Gestion des etudiants.exe
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Gestion des etudiants.pdb
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Npgsql.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Buffers.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Collections.Immutable.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Memory.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Text.Json.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Threading.Channels.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.ValueTuple.dll
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\Npgsql.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Buffers.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Collections.Immutable.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Memory.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Text.Json.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Threading.Channels.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\bin\Debug\System.ValueTuple.xml
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\obj\Debug\Gestion .FC977D05.Up2Date
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\obj\Debug\Gestion des etudiants.exe
+C:\Users\pc\Documents\WinFormsApp1\Gestion des etudiants\Gestion des etudiants\obj\Debug\Gestion des etudiants.pdb
